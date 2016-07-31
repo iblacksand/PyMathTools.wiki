@@ -2,7 +2,7 @@
 
 generates a tikz graph with the provided points
 
-*if there are to many points try using* ```pdflatex --enable-write18 --extra-mem-bot=10000000 --synctex=1 <filename>``` *to make it compile*
+*if there are too many points try using* ```pdflatex --enable-write18 --extra-mem-bot=10000000 --synctex=1 <filename>``` *to make it compile*
 
 writes a file in the directory it is run in
 
