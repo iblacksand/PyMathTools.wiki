@@ -1,16 +1,16 @@
 # elliptic_card
 
-Gets the cardinality(number of solutions) of an elliptic curve. Follows form y^2 = x^3 + ax + b mod m. Counts the point at infinity.
+Gets the cardinality(number of solutions) of an elliptic curve. Follows form *y*<sup>2</sup> = *x*<sup>3</sup> + *ax* + *b* mod *m*. Counts the point at infinity.
 
-*WARNING* This works if *m* is a prime. I only studied elliptic curves over fields.
+*WARNING* This works if *m* is a prime. I only studied elliptic curves over fields. So this is all I could do.
 
 
 returns an int of the cardinality of the function
 
 ## Arguments:
-* a - the a value in the formula
-* b - the b value in the formula
-
+* a - the *a* value in the formula
+* b - the *b* value in the formula
+* m - the *m* value in the formula
 ## Code
 
 ```python
