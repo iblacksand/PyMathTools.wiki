@@ -13,12 +13,6 @@ is_prime(99) # returns false
 is_prime(101) # returns true
 
 def is_prime(n):
-    """ Checks if a number is prime.
-
-    Keyword arguments:
-    n - the possible prime to check
-    returns true if n is prime but false if not.
-    """
     if n == 2:
         return True
     if n == 3:
