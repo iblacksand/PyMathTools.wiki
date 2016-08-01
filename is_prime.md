@@ -1,4 +1,3 @@
-# is_prime
 checks if a number is prime
 
 returns true if a number is prime, but false other wise.
