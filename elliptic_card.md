@@ -11,6 +11,7 @@ returns an int of the cardinality of the function
 * a - the *a* value in the formula
 * b - the *b* value in the formula
 * m - the *m* value in the formula
+
 ## Code
 
 ```python
