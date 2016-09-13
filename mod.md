@@ -13,8 +13,8 @@ returns n mod modulus
 ## Code
 
 ```python
-mod(5,7)
-mod(.2, 7)
+mod(5,7) # returns 5
+mod(.2, 7) # returns 3
 
 def mod(n, modulus):
     if not(float(modulus).is_integer()):
