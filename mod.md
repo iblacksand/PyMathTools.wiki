@@ -6,9 +6,9 @@ returns n mod modulus
 
 ## Arguments
 
-* n - the number to mod. If n is not an integer, it has to have an integer Inverse
+* `n` - the number to mod. If n is not an integer, it has to have an integer inverse
 
-* modulus - the modulus which has to be an integer
+* `modulus` - the modulus which has to be an integer
 
 ## Code
 
