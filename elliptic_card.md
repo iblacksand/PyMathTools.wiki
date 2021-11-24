@@ -2,7 +2,7 @@
 
 Gets the cardinality(number of solutions) of an elliptic curve. Follows form *y*<sup>2</sup> = *x*<sup>3</sup> + *ax* + *b* mod *m*. Counts the point at infinity.
 
-*WARNING* This works if *m* is a prime. I only studied elliptic curves over fields. So this is all I could do.
+**WARNING** This works if `m` is a prime.
 
 
 returns an int of the cardinality of the function
