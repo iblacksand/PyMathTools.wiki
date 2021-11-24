@@ -6,8 +6,8 @@ Returns the index of target in array
 
 
 ## Arguments:
-* array - the array that contains the target. Has to be sorted
-* target - the target element for which its index will be returned
+* `array` - the array that contains the target. Has to be sorted
+* `target` - the target element for which its index will be returned
 
 ## Code
 
