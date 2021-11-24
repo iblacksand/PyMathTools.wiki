@@ -8,9 +8,9 @@ Gets the cardinality(number of solutions) of an elliptic curve. Follows form *y*
 returns an int of the cardinality of the function
 
 ## Arguments:
-* a - the *a* value in the formula
-* b - the *b* value in the formula
-* m - the *m* value in the formula
+* `a` - the *a* value in the formula
+* `b` - the *b* value in the formula
+* `m` - the *m* value in the formula
 
 ## Code
 
