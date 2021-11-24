@@ -13,7 +13,7 @@ Returns the index of target in array
 
 ```python
 a = [1,4,6,8,9,11,56]
-binary_search(8) # returns 4
+binary_search(8) # returns 3
 
 def binary_search(array, target):
     lower = 0
